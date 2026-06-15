@@ -1,0 +1,29 @@
+     #Container {
+           height:400px;
+           width:400px;
+           position:relative;
+           background-color:gray;
+           background-image: url(./assets/1.jpg);
+              background-size:cover;
+              background-position:center;
+
+              left:35%;
+              margin-top:100px;
+          box-shadow: 10px 20px 35px;
+            
+        }
+        .btn{
+            position:absolute;
+        top:45%;
+        background-color: rgb(69, 184, 159);
+        border-radius: 10px;
+        padding: 10px;
+        cursor: pointer;
+        transform: translatex(-50%);
+    
+        }
+.btn-right{
+    position: absolute;
+    right:0;
+    transform: translatex(50%);
+}
